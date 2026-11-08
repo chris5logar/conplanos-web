@@ -6,3 +6,6 @@ node_modules/
 !.env.example
 
 fotos-originales/
+
+# Claude Code worktrees
+.claude/worktrees/
