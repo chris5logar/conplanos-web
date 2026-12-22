@@ -1,6 +1,6 @@
 # AGENTS.md · SEO Web CONPLANOS
 
-Instrucciones comunes para cualquier agente (Claude Code, Codex, ChatGPT u otro) que trabaje en este repositorio. ChatGPT actúa como orquestador del proyecto; la continuidad entre agentes vive en estos archivos, no en las conversaciones.
+Instrucciones comunes para cualquier agente (Claude Code, Codex, ChatGPT u otro) que trabaje en este repositorio. Claude Code dirige y orquesta el proyecto (orden de Chris, 21/12/2026); ChatGPT y Gemini/Antigravity dan soporte; la continuidad entre agentes vive en estos archivos, no en las conversaciones.
 
 ## Qué es este proyecto
 
