@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T19:58:34.734Z",
+  "checkedAt": "2026-12-26T18:51:15.063Z",
   "sitemap": {
     "errors": 0,
     "warnings": 0
@@ -31,19 +31,19 @@
       "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/comunidades-campesinas/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/declaratoria-fabrica/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/licencia-funcionamiento/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/puntos-geodesicos/": {
       "verdict": "PASS",
@@ -51,19 +51,19 @@
       "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/habilitaciones-urbanas/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/asesoramiento-legal/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/guias/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/guias/licencia-de-edificacion/": {
       "verdict": "PASS",
@@ -71,19 +71,19 @@
       "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/guias/declaratoria-de-fabrica/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/guias/saneamiento-fisico-legal/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     },
     "https://conplanos.com/guias/levantamiento-topografico/": {
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED"
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED"
     }
   }
 }
